@@ -1,0 +1,276 @@
+.tile {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 25px;
+  height: 21px;
+  border-radius: 4px;
+  color: white;
+  background: linear-gradient(#ffffff26, transparent), var(--plastic);
+  box-shadow:
+    inset 0 2px #ffffff4a,
+    inset 0 -1px #0001,
+    0 3px color-mix(in srgb, var(--plastic), black 23%),
+    0 5px 5px #11205017;
+  transition: translate var(--response);
+}
+.tile:before,
+.tile:after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 4px;
+  height: 4px;
+  width: 7px;
+  border-radius: 45% 45% 15% 15%;
+  background: var(--plastic);
+  box-shadow: inset 0 1.5px #fff6;
+}
+.tile:after {
+  left: auto;
+  right: 4px;
+}
+.tile svg.lucide {
+  stroke-width: 2.3;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .primary,
+  .round,
+  .close,
+  button[title='Favorito'] {
+    transition-property: background-color, color, border-color, box-shadow, opacity, scale;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .primary:active {
+    scale: 0.986;
+  }
+  :is(.round, .close, button[title='Favorito']):active {
+    scale: 0.94;
+  }
+  button:focus-visible > .tile {
+    translate: 0 -1.5px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    button:hover > .tile {
+      translate: 0 -1.5px;
+    }
+  }
+  button:active > .tile {
+    translate: 0 0;
+  }
+}
+.surprise {
+  padding: 6px 3px;
+}
+nav {
+  padding: 4px 0 14px;
+}
+nav button,
+.bottom button {
+  height: 42px;
+  padding: 0 11px;
+  gap: 12px;
+  white-space: nowrap;
+}
+h4 {
+  margin: 22px 12px 10px;
+}
+.bottom {
+  padding: 10px 0;
+}
+.brand {
+  min-height: 78px;
+}
+.brand span {
+  font-weight: 850;
+  letter-spacing: -0.065em;
+}
+.filters,
+.places summary,
+.skyBanner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.filters select {
+  max-width: 230px;
+}
+.filters small {
+  white-space: nowrap;
+}
+.places {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  align-items: start;
+  margin: 20px 0;
+}
+.places summary {
+  cursor: pointer;
+  padding: 20px;
+  list-style: none;
+}
+.places summary:hover {
+  background: var(--active);
+}
+.places img {
+  border-radius: 4px;
+  box-shadow: 0 1px 6px #12225420;
+}
+.places small {
+  display: block;
+  margin-top: 5px;
+}
+.places svg {
+  margin-left: auto;
+}
+.places details[open] summary svg {
+  rotate: 180deg;
+}
+.places .pad {
+  padding-top: 0;
+}
+.skyBanner {
+  position: relative;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 20px;
+  padding: 32px;
+  background:
+    radial-gradient(#fff6 0.7px, transparent 1.2px) 0 0/43px 43px,
+    linear-gradient(120deg, #191544, #423484);
+  overflow: hidden;
+}
+.skyBanner h2 {
+  font-size: 28px;
+}
+.skyBanner {
+  isolation: isolate;
+  background: linear-gradient(125deg, #dcfcf3, #abedd1);
+  color: #144d47;
+  justify-content: space-between;
+}
+.skyBanner:after {
+  transform: rotate(180deg);
+}
+.skyBanner h2 {
+  margin: 17px 0 8px;
+}
+.line b {
+  text-align: right;
+}
+.toolGrid .tile {
+  transform: scale(1.25);
+  margin-right: 9px;
+}
+.toolGrid button:nth-child(3n + 1) .tile {
+  --plastic: #346cf6 !important;
+}
+.toolGrid button:nth-child(3n + 2) .tile {
+  --plastic: #24b391 !important;
+}
+@media (max-height: 850px) {
+  nav button,
+  .bottom button {
+    height: 37px;
+    margin-bottom: 3px;
+  }
+  .brand {
+    min-height: 68px;
+  }
+  h4 {
+    margin: 14px 12px 9px;
+  }
+}
+@media (max-width: 870px) {
+  .filters {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 620px) {
+  .pageTitle h1 {
+    font-size: 20px;
+  }
+  .pageTitle .tile {
+    display: none;
+  }
+  .skyBanner {
+    padding: 18px;
+  }
+  .skyBanner h2 {
+    font-size: 21px;
+  }
+  .heading .tile {
+    scale: 0.86;
+  }
+  .filters {
+    gap: 4px;
+  }
+  .heading h2 {
+    font-size: 15px;
+  }
+  .heading .row {
+    gap: 6px;
+  }
+  .skyBanner span {
+    font-size: 12px;
+  }
+  .surprise {
+    padding: 0;
+    scale: 0.85;
+  }
+  .filters select {
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+aside button {
+  position: relative;
+  isolation: isolate;
+}
+.selection {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+}
+aside button.active {
+  background: transparent;
+  color: var(--blue);
+  font-weight: 650;
+}
+aside .selection {
+  background: var(--active);
+}
+.hero .city {
+  pointer-events: none;
+}
+.app,
+header,
+.box {
+  transition:
+    box-shadow var(--response),
+    background-color var(--response),
+    border-color var(--response),
+    color var(--response);
+}
+button.box {
+  transition-property: box-shadow, background-color, border-color, color, opacity;
+}
+@media (min-width: 1101px) {
+  aside {
+    transition:
+      background-color var(--response),
+      border-color var(--response),
+      color var(--response);
+  }
+}

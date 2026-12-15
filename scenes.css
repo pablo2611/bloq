@@ -1,0 +1,375 @@
+.stage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  user-select: none;
+}
+.stage canvas {
+  display: block;
+  outline: none;
+}
+.city .stage,
+.weatherModel,
+.phaseModel {
+  pointer-events: none;
+}
+.weatherModel {
+  width: 46%;
+  max-width: 160px;
+  height: 145px;
+}
+.phaseModel {
+  width: 30%;
+  height: 170px;
+}
+.geoPanel,
+.skyChart {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(265px, 1fr);
+  border-radius: 17px;
+  overflow: hidden;
+  margin: 18px 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.globeView,
+.horizon {
+  height: clamp(345px, 43vh, 490px);
+  cursor: grab;
+}
+.globeView {
+  background: radial-gradient(circle at 54% 48%, #224681, #0b162f 68%);
+}
+.horizon {
+  background: linear-gradient(180deg, #1c4285, #1c1846 80%);
+}
+.geoInfo,
+.skyReadout {
+  padding: 24px;
+  align-self: center;
+  min-width: 0;
+}
+.geoInfo select {
+  margin: 18px 0;
+  max-width: 100%;
+}
+.geoInfo b {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.geoInfo a {
+  margin-bottom: 16px;
+}
+.skyReadout input {
+  accent-color: var(--blue);
+  padding: 0;
+  margin: 20px 0 4px;
+}
+.skyReadout select {
+  margin-top: 16px;
+}
+.skyReadout > .line {
+  font-size: 13px;
+}
+.skyReadout > small {
+  display: block;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+@media (max-width: 820px) {
+  .geoPanel,
+  .skyChart {
+    grid-template-columns: 100%;
+  }
+  .geoInfo,
+  .skyReadout {
+    padding: 16px;
+  }
+  .horizon,
+  .globeView {
+    height: 330px;
+  }
+  .phaseModel {
+    height: 115px;
+    flex: none;
+  }
+  .geoInfo select {
+    margin: 12px 0;
+  }
+}
+.glError {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  font-size: 13px;
+  text-align: center;
+  padding: 10px;
+}
+.solarBox {
+  margin-bottom: 20px;
+}
+.universe,
+.globeView,
+.horizon {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #090e29;
+  color: white;
+}
+.universe {
+  height: clamp(460px, 60vh, 720px);
+  cursor: grab;
+}
+.universe:active,
+.globeView:active {
+  cursor: grabbing;
+}
+.bodyLabel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  color: #e0eaff;
+  text-shadow:
+    0 1px 4px #000,
+    1px 1px 2px #111630;
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 16px;
+  padding: 0 3px;
+  white-space: nowrap;
+}
+.universe button:hover:not(:disabled) {
+  color: white;
+  background: #5363a980;
+}
+.universeTop {
+  position: absolute;
+  inset: 18px 20px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  pointer-events: none;
+  gap: 8px;
+}
+.universeTop b {
+  font-size: 20px;
+  letter-spacing: -0.035em;
+}
+.universeTop time {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+  color: #c4cef9;
+  font-variant-numeric: tabular-nums;
+}
+.universeTop button,
+.sceneControl {
+  border: 1px solid #fff4;
+  background: #182844c2;
+  color: white;
+  pointer-events: auto;
+  padding: 9px 13px;
+  font-size: 13px;
+  border-radius: 11px;
+}
+.gesture {
+  position: absolute;
+  bottom: 14px;
+  inset-inline: 12px;
+  font-size: 11px;
+  color: #c6cff2;
+  pointer-events: none;
+  text-align: center;
+  text-shadow: 0 1px 2px #090e29;
+}
+.simulationBar {
+  padding: 14px 18px 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.simulationBar select {
+  width: auto;
+  font-size: 13px;
+  margin: 0;
+  max-width: 100%;
+}
+.playTime {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  justify-content: center;
+  background: var(--active);
+  color: var(--blue);
+}
+.scaleNote {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.55;
+  padding: 2px 18px 16px;
+}
+.chronology {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+.chronology label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+.chronology input {
+  margin: 0;
+  width: auto;
+  min-width: 0;
+  font-size: 12px;
+}
+.chronology input[type='range'] {
+  flex: 1;
+  accent-color: var(--blue);
+  padding: 0;
+  min-width: 80px;
+}
+.simulationBar select {
+  max-width: min(215px, 100%);
+}
+.scienceIntro,
+.scienceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+  margin: 0 0 18px;
+}
+.scienceIntro {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+.scienceIntro h2 {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.scienceIntro img {
+  display: block;
+  width: 172px;
+  height: 112px;
+  object-fit: contain;
+  background: black;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+.planetInfo a {
+  font-size: 12px;
+  color: var(--blue);
+  text-decoration: none;
+}
+.planetInfo summary {
+  font-weight: 650;
+  padding: 18px 0;
+  cursor: pointer;
+}
+.planetInfo details {
+  border-top: 1px solid var(--line);
+}
+.planetInfo details[open] {
+  padding-bottom: 16px;
+}
+.planetInfo .line {
+  font-size: 13px;
+  padding: 11px 0;
+  width: 100%;
+  text-align: left;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.planetInfo .line b {
+  text-align: right;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.planetInfo button.line:hover b {
+  color: var(--blue);
+}
+.planetInfo p,
+.planetInfo small {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.sourceLinks {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .scienceGrid,
+  .scienceIntro {
+    grid-template-columns: 100%;
+    row-gap: 12px;
+  }
+  .scienceIntro img {
+    width: 100%;
+    height: 146px;
+  }
+  .chronology label {
+    width: 100%;
+  }
+  .chronology input[type='datetime-local'] {
+    flex: 1;
+  }
+  .planetInfo .line {
+    font-size: 12px;
+  }
+  .universeTop b {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 700px) {
+  .universe {
+    height: 440px;
+  }
+  .universeTop {
+    inset: 14px 12px auto;
+  }
+  .universeTop b {
+    font-size: 16px;
+  }
+  .universeTop time,
+  .gesture {
+    font-size: 10px;
+  }
+  .universeTop button {
+    font-size: 11px;
+    gap: 4px;
+    padding: 8px;
+  }
+  .simulationBar {
+    gap: 8px;
+    padding: 12px;
+  }
+  .simulationBar select {
+    font-size: 12px;
+    padding: 10px 6px;
+  }
+  .simulationBar .spacer {
+    display: none;
+  }
+  .simulationBar select:last-child,
+  .simulationBar select[aria-label='Escala orbital'] {
+    width: calc(50% - 4px);
+  }
+  .scaleNote {
+    font-size: 11px;
+    padding: 0 12px 12px;
+  }
+  .bodyLabel {
+    font-size: 10px;
+  }
+}

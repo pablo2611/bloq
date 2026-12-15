@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+test-results/
+playwright-report/
+Bloq.zip
+Antes.webm
+Despues.webm
+Explorar.mp4
+Bloq-visual.pdf
+*-results.json
+.vercel
+.env*
+# Original export duplicates (the public app and docs keep optimized resources)
+/Bloq-portada.png
+/Sismos.png
+/air.png
+/atlas.png
+/city.png
+/quakes.png
+/space.png
+/studio-city.png
+/weather.png
+/uploads/

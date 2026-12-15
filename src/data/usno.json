@@ -1,0 +1,230 @@
+[
+  {
+    "lon": 139.69,
+    "lat": 35.68,
+    "date": "2025-03-20",
+    "offset": 9.0,
+    "solar": [
+      {
+        "phen": "Begin Civil Twilight",
+        "time": "05:20"
+      },
+      {
+        "phen": "Rise",
+        "time": "05:45"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "11:49"
+      },
+      {
+        "phen": "Set",
+        "time": "17:53"
+      },
+      {
+        "phen": "End Civil Twilight",
+        "time": "18:18"
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Upper Transit",
+        "time": "03:34"
+      },
+      {
+        "phen": "Set",
+        "time": "08:24"
+      },
+      {
+        "phen": "Rise",
+        "time": "23:40"
+      }
+    ]
+  },
+  {
+    "lon": 15.65,
+    "lat": 78.22,
+    "date": "2025-12-21",
+    "offset": 1.0,
+    "solar": [
+      {
+        "phen": "Object continuously below the Horizon",
+        "time": null
+      },
+      {
+        "phen": "Object continuously below the Twilight Limit",
+        "time": null
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Object continuously below the Horizon",
+        "time": null
+      }
+    ]
+  },
+  {
+    "lon": 151.21,
+    "lat": -33.87,
+    "date": "2025-12-21",
+    "offset": 11.0,
+    "solar": [
+      {
+        "phen": "Begin Civil Twilight",
+        "time": "05:12"
+      },
+      {
+        "phen": "Rise",
+        "time": "05:41"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "12:53"
+      },
+      {
+        "phen": "Set",
+        "time": "20:06"
+      },
+      {
+        "phen": "End Civil Twilight",
+        "time": "20:35"
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Rise",
+        "time": "06:07"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "13:45"
+      },
+      {
+        "phen": "Set",
+        "time": "21:20"
+      }
+    ]
+  },
+  {
+    "lon": 15.65,
+    "lat": 78.22,
+    "date": "2025-06-21",
+    "offset": 2.0,
+    "solar": [
+      {
+        "phen": "Object continuously above the Horizon",
+        "time": null
+      },
+      {
+        "phen": "Object continuously above the Twilight Limit",
+        "time": null
+      },
+      {
+        "phen": "Lower Transit",
+        "time": "00:59"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "12:59"
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Object continuously above the Horizon",
+        "time": null
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "08:57"
+      },
+      {
+        "phen": "Lower Transit",
+        "time": "21:24"
+      }
+    ]
+  },
+  {
+    "lon": -3.7,
+    "lat": 40.42,
+    "date": "2024-06-21",
+    "offset": 2.0,
+    "solar": [
+      {
+        "phen": "Begin Civil Twilight",
+        "time": "06:12"
+      },
+      {
+        "phen": "Rise",
+        "time": "06:45"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "14:17"
+      },
+      {
+        "phen": "Set",
+        "time": "21:49"
+      },
+      {
+        "phen": "End Civil Twilight",
+        "time": "22:22"
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Upper Transit",
+        "time": "01:16"
+      },
+      {
+        "phen": "Set",
+        "time": "05:40"
+      },
+      {
+        "phen": "Rise",
+        "time": "21:55"
+      }
+    ]
+  },
+  {
+    "lon": -79.52,
+    "lat": 8.98,
+    "date": "2025-03-20",
+    "offset": -5.0,
+    "solar": [
+      {
+        "phen": "Begin Civil Twilight",
+        "time": "06:01"
+      },
+      {
+        "phen": "Rise",
+        "time": "06:22"
+      },
+      {
+        "phen": "Upper Transit",
+        "time": "12:25"
+      },
+      {
+        "phen": "Set",
+        "time": "18:29"
+      },
+      {
+        "phen": "End Civil Twilight",
+        "time": "18:50"
+      }
+    ],
+    "lunar": [
+      {
+        "phen": "Upper Transit",
+        "time": "04:41"
+      },
+      {
+        "phen": "Set",
+        "time": "10:34"
+      },
+      {
+        "phen": "Rise",
+        "time": "23:40"
+      }
+    ]
+  }
+]

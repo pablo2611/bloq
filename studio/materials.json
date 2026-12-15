@@ -1,0 +1,7 @@
+{
+  "stud": {"diameter": 0.608, "height": 0.18},
+  "plastic": {"roughness": 0.34, "metalness": 0.012, "coat": 0.17},
+  "camera": {"inclination": 62, "azimuth": 24},
+  "lights": [[[-7,-11,16],3600,8],[[10,-6,9],1350,7],[[4,7,13],2500,6]],
+  "palette": {"white":"f4f8ff","gold":"ffad03","yellow":"ffda10","orange":"f96b05","red":"ed291a","blue":"0878ed","navy":"172c5d","grass":"6abb21"}
+}
