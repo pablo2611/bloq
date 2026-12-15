@@ -8,6 +8,8 @@
 
 Clima · Atlas · Astronomía · Sismos · Mercados · Herramientas
 
+[Abrir Bloq](https://bloq-black.vercel.app) · [Código y documentación](https://github.com/pablo2611/bloq)
+
 [![CI](https://github.com/pablo2611/bloq/actions/workflows/ci.yml/badge.svg)](https://github.com/pablo2611/bloq/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-3D-161616?logo=threedotjs)
@@ -85,3 +87,4 @@ Las cotizaciones son informativas, los sismos no predicen terremotos y los cálc
 ## Atribuciones y licencia
 
 Se conserva la licencia ISC declarada en el proyecto original para el código. Los datos de World Countries están sujetos a ODbL y mantienen su licencia en `public/atlas-license.txt`. El catálogo estelar y otras fuentes mantienen sus atribuciones en los archivos y documentos correspondientes. El proyecto no está afiliado con LEGO ni con los proveedores de datos.
+
