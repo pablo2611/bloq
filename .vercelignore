@@ -2,7 +2,7 @@
 node_modules/
 tests/
 .github/
-studio/
+studio/sets.py
 *.webm
 *.mp4
 *.zip
@@ -17,3 +17,4 @@ Sismos.png
 air.png
 atlas.png
 city.png
+
